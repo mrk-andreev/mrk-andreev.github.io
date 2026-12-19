@@ -137,7 +137,7 @@
         </picture>
         <div>
             <h1>Mark Andreev</h1>
-            <p class="role">Senior Software Engineer · London, UK</p>
+            <p class="role">Senior Software Engineer · Trading &amp; Data Infrastructure · London, UK</p>
             <p>I build infrastructure for systematic trading at ExodusPoint. At Man Group, I worked on Java systems that route orders and process executions. Before that, I built time-series data platforms and Python tools for industrial research.</p>
             <nav aria-label="Contact and profiles">
                 <a href="mailto:mark.andreev@gmail.com">mark.andreev@gmail.com</a>
@@ -157,11 +157,11 @@
             </article>
             <article>
                 <h3><a rel="nofollow" href="https://www.man.com/">Man Group</a></h3>
-                <p class="meta">Senior Software Engineer · May 2024 – Nov 2026</p>
-                <p>I worked on pre-trade checks, order routing, FIX broker gateways and execution reports for AHL’s order management system (OMS). I also built Python tools to replay orders, reconcile data and analyse executions.</p>
+                <p class="meta">Senior Software Engineer · May 2024 – Dec 2026</p>
+                <p>I worked on pre-trade checks, order routing, FIX broker gateways and execution reports for AHL’s order management system (OMS). I built Python tools to replay orders, reconcile data and analyse executions. I also provided third-line production support, investigating incidents across the order lifecycle.</p>
                 <ul>
                     <li>Redesigned concurrent processing of execution reports for equity orders and baskets in Java. Tested concurrent updates with Lincheck. Processing took <strong>60% less time</strong> in a replay of a full day of production orders.</li>
-                    <li>Cut the load time for a full day of trade tickets by <strong>about 70%</strong> through JVM profiling and SQL tuning.</li>
+                    <li>Profiled JVM execution paths with async-profiler and tuned Oracle SQL queries, reducing the load time for a full day of trade tickets by <strong>about 70%</strong>.</li>
                     <li>Added support for power and gas strips, interest rate and inflation swaps, securitised products, FX and non-deliverable forwards, cash equities and equity swaps.</li>
                 </ul>
             </article>
@@ -171,9 +171,9 @@
                     Software &amp; Machine Learning Engineer · May 2017 – Sep 2019</p>
                 <p>I built a feature store for industrial sensor data using PostgreSQL and TimescaleDB, then moved ingestion to Kafka and analytical queries to ClickHouse.</p>
                 <ul>
-                    <li>Reduced memory use in the Python SDK by streaming data in chunks into NumPy and Arrow buffers. Researchers could work with large time series without loading a whole dataset into memory.</li>
-                    <li>Designed ClickHouse projections and built a query planner to speed up recurring analyses.</li>
-                    <li>Rebuilt the Kafka subscription proxy with Java 21 virtual threads and shared subscriptions, and moved the Python model-serving runtime to Kubernetes.</li>
+                    <li>Reduced Python SDK memory usage by <strong>30%</strong> by streaming data in chunks into NumPy and Arrow buffers. Researchers could work with large time series without loading a whole dataset into memory.</li>
+                    <li>Designed ClickHouse projections and built a query planner that reduced execution time for frequently used analytical queries by <strong>63%</strong>.</li>
+                    <li>Rebuilt the Kafka subscription proxy using Java 21 virtual threads and shared subscriptions, reducing CPU usage by <strong>80%</strong>.</li>
                 </ul>
             </article>
         </div>
@@ -185,9 +185,9 @@
             <div>
                 <h3>Tools and demos</h3>
                 <a href="https://fixparser.mrkandreev.name/">FIX Protocol Parser</a>
+                <a href="https://github.com/mrk-andreev/cmf_backtest">C++ Backtesting Engine</a>
                 <a href="https://explain.mrkandreev.name/">SQL Query Plan Visualizer</a>
                 <a href="https://github.com/mrk-andreev/demo-tsplayer">Time-Series Player</a>
-                <a href="/snippets/gitignore-generator/">.gitignore generator</a>
             </div>
             <div>
                 <h3>Article and talks</h3>
@@ -225,9 +225,9 @@
         <h2>Education &amp; research</h2>
         <div>
             <p><strong>Lomonosov Moscow State University</strong><br>
-                M.Sc. in Computational Mathematics and Cybernetics</p>
+                Master’s in Applied Mathematics and Computer Science</p>
             <p><strong>Moscow Power Engineering Institute</strong><br>
-                B.Sc. in Automatics and Computer Science</p>
+                Bachelor’s in Applied Mathematics and Computer Science</p>
             <details>
                 <summary>Publications on inflation expectations</summary>
                 <ul>
